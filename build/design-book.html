@@ -1,0 +1,673 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>DayFlow 产品设计书</title>
+<meta name="author" content="DayFlow Design">
+<meta name="description" content="DayFlow 产品设计书 — 构成主义 × 数字界面，智能日程规划系统。">
+<link rel="stylesheet" href="book.css">
+</head>
+<body>
+
+<!-- ============================================================
+     PAGE 01 — 封面
+     ============================================================ -->
+<section class="page cover">
+  <div class="grain"></div>
+  <div class="cover__spine">
+    <span>ВРЕМЯ РАБОТАЕТ НА ВАС</span>
+  </div>
+
+  <header class="cover__top">
+    <div class="cover__top-l">
+      <b>ПРОЕКТ 01</b>
+      <span>个人时间规划系统</span>
+    </div>
+    <div class="cover__top-c">
+      产品设计书
+      <span>PRODUCT DESIGN BOOK</span>
+    </div>
+    <div class="cover__top-r">
+      2026 / V1.0
+      <span>08 PAGES</span>
+    </div>
+  </header>
+  <div class="cover__topline"></div>
+
+  <div class="cover__word" data-text="DAYFLOW">DAYFLOW</div>
+  <div class="cover__slogan">
+    <span>MAKE TIME WORK FOR YOU.</span>
+    <i></i>
+  </div>
+
+  <div class="cover__cn">
+    <span class="cover__cn-kicker">让时间流动起来</span>
+    <h1>让生活<br><em>井然有序。</em></h1>
+    <p>一款以智能日程规划为核心的个人时间管理工具。输入固定日程、待办事项与优先级，系统自动生成每日计划。</p>
+  </div>
+
+  <div class="cover__band">
+    <span>СИСТЕМА ПЛАНИРОВАНИЯ ВРЕМЕНИ</span>
+    <b>／ 智能日程规划系统</b>
+  </div>
+
+  <div class="clock" aria-hidden="true">
+    <div class="clock__wedge"></div>
+    <div class="clock__ticks"></div>
+    <div class="clock__hole">
+      <span class="clock__big">24</span>
+      <span class="clock__unit">H / DAY</span>
+      <span class="clock__sub">ПЛАН</span>
+    </div>
+    <span class="clock__num n6">06</span>
+    <span class="clock__num n12">12</span>
+    <span class="clock__num n18">18</span>
+    <span class="clock__num n24">24</span>
+    <span class="clock__hand"></span>
+    <span class="clock__pin"></span>
+  </div>
+
+  <div class="cover__stamp">ВНУТРЕННЕЕ<span>内部资料</span></div>
+
+  <div class="cover__ghost">01</div>
+  <div class="cover__dots"></div>
+  <div class="cover__issue">
+    <span>第 01 版 / 封面</span>
+    <span>ЦЕНА 0 ₽ — 内部发行</span>
+  </div>
+
+  <div class="cover__meta">
+    <div><span>编制</span><b>DAYFLOW DESIGN</b></div>
+    <div><span>版本</span><b>V1.0 / 2026.11</b></div>
+    <div><span>开本</span><b>210 × 297 mm</b></div>
+    <div><span>语言</span><b>中文 / РУССКИЙ</b></div>
+  </div>
+
+  <div class="cover__barcode" aria-hidden="true">
+    <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+    <span>DF—2026—01—CN</span>
+  </div>
+
+  <div class="crop crop--tl"></div><div class="crop crop--tr"></div>
+  <div class="crop crop--bl"></div><div class="crop crop--br"></div>
+</section>
+
+<!-- ============================================================
+     PAGE 02 — 产品简介
+     ============================================================ -->
+<section class="page p2">
+  <div class="grain"></div>
+  <div class="runhead">
+    <span>DAYFLOW 产品设计书</span>
+    <span class="runhead__mid">СИСТЕМА ПЛАНИРОВАНИЯ ВРЕМЕНИ</span>
+    <span>2026.11 / V1.0</span>
+  </div>
+
+  <div class="p2__kicker kicker"><i></i>01 / 产品简介 — OVERVIEW</div>
+
+  <div class="p2__head">
+    <h2 class="p2__title">不是日历，<br>也不是待办清单。</h2>
+    <div class="p2__side">
+      <span class="p2__side-num">01</span>
+      <p>DayFlow 把「什么时候做」这件事，交给系统。</p>
+      <div class="p2__side-meta">第 02 版 · 产品简介<br>DESIGN DESPATCH / 02</div>
+    </div>
+  </div>
+  <div class="p2__deck">DayFlow 是一款以智能日程规划为核心的个人时间管理工具。</div>
+  <div class="rule-thick"></div>
+
+  <div class="inputbar">
+    <div class="inputbar__label">SYSTEM INPUT<span>系统输入</span></div>
+    <ul>
+      <li><b>01</b>固定日程</li>
+      <li><b>02</b>待办事项</li>
+      <li><b>03</b>任务优先级</li>
+      <li><b>04</b>预计耗时</li>
+      <li><b>05</b>截止日期</li>
+    </ul>
+    <div class="inputbar__out">→ 每日计划</div>
+  </div>
+
+  <div class="p2__cols">
+    <p class="dropcap">DayFlow 是一款以智能日程规划为核心的个人时间管理工具，旨在帮助用户更合理地分配时间，在学习、工作与生活之间建立有序而灵活的节奏。</p>
+    <p>不同于传统日历和待办事项工具需要用户手动安排每一项任务，DayFlow 希望将时间规划的过程交给系统。</p>
+    <p>用户只需输入自己的固定日程、待办事项、任务优先级、预计耗时与截止日期，DayFlow 就能综合考虑时间约束、任务紧急程度和个人安排，自动生成每日计划，将分散的空闲时间转化为合理的任务安排。</p>
+  </div>
+
+  <figure class="fig01">
+    <figcaption class="figcap"><b>图 01</b> 固定日程与可自由支配时间 / FIXED &amp; FREE</figcaption>
+    <div class="fig01__bar">
+      <span class="fx" style="width:15%">FIXED</span>
+      <span class="fr" style="width:26%">FREE</span>
+      <span class="fx" style="width:11%">FIXED</span>
+      <span class="fr" style="width:18%">FREE</span>
+      <span class="fx" style="width:9%">FIXED</span>
+      <span class="fr" style="width:21%">FREE</span>
+    </div>
+    <div class="fig01__axis"><span>06:00</span><span>12:00</span><span>18:00</span><span>24:00</span></div>
+  </figure>
+
+  <blockquote class="p2__quote">
+    <span class="p2__quote-mark">“</span>
+    <p>从「知道自己要做什么」<br>到「知道自己应该什么时候做」。</p>
+    <span class="p2__quote-en">THE GAP THAT DAYFLOW CLOSES</span>
+  </blockquote>
+
+  <div class="p2__data">
+    <div><b>24<small>H</small></b><span>DAILY WINDOW</span><i>每日可支配时间识别</i></div>
+    <div><b>06</b><span>CORE MODULES</span><i>核心功能模块</i></div>
+    <div><b>05</b><span>INPUT ITEMS</span><i>系统输入项</i></div>
+    <div><b>AUTO</b><span>RE—PLAN</span><i>动态重排与协调</i></div>
+  </div>
+
+  <div class="p2__band">
+    <span>MAKE TIME WORK FOR YOU.</span>
+    <i>让时间为你工作</i>
+    <b>№ 01</b>
+  </div>
+
+  <div class="folio"><span>DAYFLOW — 让时间流动起来</span><span>第 02 版 / 共 08 版</span></div>
+  <div class="crop crop--tl"></div><div class="crop crop--tr"></div>
+  <div class="crop crop--bl"></div><div class="crop crop--br"></div>
+</section>
+
+<!-- ============================================================
+     PAGE 03 — 核心功能 01–03
+     ============================================================ -->
+<section class="page p3">
+  <div class="grain"></div>
+  <div class="runhead">
+    <span>DAYFLOW 产品设计书</span>
+    <span class="runhead__mid">ФУНКЦИИ / СИСТЕМА</span>
+    <span>2026.11 / V1.0</span>
+  </div>
+
+  <div class="pattern-ring"></div>
+  <div class="pattern-tri"></div>
+  <div class="pattern-dots"></div>
+
+  <div class="p3__kicker kicker"><i></i>02 / 核心功能 — FUNCTIONS</div>
+  <div class="p3__head">
+    <h2>六个模块，<br>构成一套系统。</h2>
+    <div class="p3__head-side">
+      <span>F.01 — F.06</span>
+      <p>从固定日程中识别自由时间，再把任务放进真正合适的位置。自动规划不意味着失去选择权。</p>
+    </div>
+  </div>
+
+  <div class="rule-thick"></div>
+
+  <article class="module module--1">
+    <div class="module__num"><span>01</span><i>F.01</i></div>
+    <div class="module__body">
+      <h3>固定日程管理</h3>
+      <div class="module__en">FIXED SCHEDULE</div>
+      <p>记录课程、会议及其他周期性活动，支持重复规则与临时调整。系统以此为基础识别用户每天真正可以自由支配的时间。</p>
+    </div>
+    <div class="module__icon">
+      <svg viewBox="0 0 64 64"><rect x="6" y="10" width="52" height="48" fill="none" stroke="currentColor" stroke-width="4"/><line x1="6" y1="24" x2="58" y2="24" stroke="currentColor" stroke-width="4"/><line x1="20" y1="4" x2="20" y2="16" stroke="currentColor" stroke-width="4"/><line x1="44" y1="4" x2="44" y2="16" stroke="currentColor" stroke-width="4"/><rect x="34" y="32" width="16" height="12" fill="#E63225"/><line x1="13" y1="34" x2="23" y2="34" stroke="currentColor" stroke-width="4"/><line x1="13" y1="44" x2="27" y2="44" stroke="currentColor" stroke-width="4"/></svg>
+    </div>
+  </article>
+
+  <article class="module module--2">
+    <div class="module__num"><span>02</span><i>F.02</i></div>
+    <div class="module__body">
+      <h3>灵活任务管理</h3>
+      <div class="module__en">FLEXIBLE TASKS</div>
+      <p>集中管理待办事项，设置任务优先级、截止日期、预计耗时及单次投入时间。支持任务拆分，让长期目标也能自然融入日常安排。</p>
+    </div>
+    <div class="module__icon">
+      <svg viewBox="0 0 64 64"><rect x="8" y="8" width="34" height="10" fill="none" stroke="currentColor" stroke-width="4"/><rect x="8" y="24" width="48" height="10" fill="none" stroke="currentColor" stroke-width="4"/><rect x="8" y="40" width="42" height="10" fill="none" stroke="currentColor" stroke-width="4"/><path d="M22 13 L26 17 L33 9" fill="none" stroke="#E63225" stroke-width="4"/><path d="M46 29 L50 33 L57 25" fill="none" stroke="#E63225" stroke-width="4"/></svg>
+    </div>
+  </article>
+
+  <article class="module module--3">
+    <div class="module__num"><span>03</span><i>F.03</i></div>
+    <div class="module__body">
+      <h3>智能日程规划</h3>
+      <div class="module__en">AUTO PLAN</div>
+      <p>根据固定日程与待办任务，自动分配每日可用时间。综合考虑任务优先级、时间适配程度和个人安排，生成合理的时间表。</p>
+    </div>
+    <div class="module__icon">
+      <svg viewBox="0 0 64 64"><line x1="6" y1="20" x2="58" y2="20" stroke="currentColor" stroke-width="3"/><line x1="6" y1="32" x2="58" y2="32" stroke="currentColor" stroke-width="3"/><line x1="6" y1="44" x2="58" y2="44" stroke="currentColor" stroke-width="3"/><rect x="10" y="14" width="22" height="12" fill="currentColor"/><rect x="26" y="26" width="14" height="12" fill="#F2EFE6"/><path d="M18 52 L46 52" stroke="currentColor" stroke-width="4"/><path d="M40 46 L48 52 L40 58" fill="none" stroke="currentColor" stroke-width="4"/></svg>
+    </div>
+  </article>
+
+  <div class="indexstrip">
+    <span class="indexstrip__label"><b>MODULE<br>INDEX</b></span>
+    <div class="indexstrip__item"><b>F.01</b>固定日程管理</div>
+    <div class="indexstrip__item"><b>F.02</b>灵活任务管理</div>
+    <div class="indexstrip__item"><b>F.03</b>智能日程规划</div>
+    <div class="indexstrip__item"><b>F.04</b>动态调整</div>
+    <div class="indexstrip__item"><b>F.05</b>灵活的时间管理</div>
+    <div class="indexstrip__item"><b>F.06</b>自主控制</div>
+  </div>
+
+  <p class="p3__note">
+    <span>共享同一套时间数据</span>
+    六个模块并不独立工作：固定日程定义边界，任务决定内容，规划与重排负责把两者放进同一条时间轴。
+  </p>
+
+  <div class="folio"><span>DAYFLOW — 六个模块 / SIX MODULES</span><span>第 03 版 / 共 08 版</span></div>
+  <div class="crop crop--tl"></div><div class="crop crop--tr"></div>
+  <div class="crop crop--bl"></div><div class="crop crop--br"></div>
+</section>
+
+<!-- ============================================================
+     PAGE 04 — 核心功能 04–06
+     ============================================================ -->
+<section class="page p4">
+  <div class="grain"></div>
+  <div class="runhead">
+    <span>DAYFLOW 产品设计书</span>
+    <span class="runhead__mid">ФУНКЦИИ — ПРОДОЛЖЕНИЕ</span>
+    <span>2026.11 / V1.0</span>
+  </div>
+
+  <div class="p4__kicker kicker"><i></i>02 / 核心功能 — 续</div>
+  <div class="p4__rule"></div>
+
+  <article class="big04">
+    <div class="big04__num">04</div>
+    <div class="big04__body">
+      <h3>动态调整</h3>
+      <div class="module__en">DYNAMIC RESCHEDULE</div>
+      <p>当临时事件打乱原有计划，或任务实际耗时与预期不符时，系统能够重新评估剩余时间，调整后续任务安排，让计划始终与现实保持同步。</p>
+    </div>
+    <div class="big04__icon">
+      <svg viewBox="0 0 64 64"><path d="M50 22 A 22 22 0 0 0 14 30" fill="none" stroke="#F2EFE6" stroke-width="4"/><path d="M14 16 L14 30 L28 30" fill="none" stroke="#F2EFE6" stroke-width="4"/><path d="M14 42 A 22 22 0 0 0 50 34" fill="none" stroke="#E63225" stroke-width="4"/><path d="M50 48 L50 34 L36 34" fill="none" stroke="#E63225" stroke-width="4"/></svg>
+    </div>
+    <span class="big04__tag">FIG. 03 — RE—PLAN</span>
+    <div class="big04__flow">
+      <span>临时事件</span><i>→</i><span>重新评估剩余时间</span><i>→</i><span>后续任务后移</span>
+    </div>
+  </article>
+
+  <div class="p4__pair">
+    <article class="smallmod">
+      <div class="smallmod__top"><span>05</span><i>F.05</i></div>
+      <h3>灵活的时间管理</h3>
+      <div class="module__en">FLEXIBLE DENSITY</div>
+      <p>DayFlow 不追求将每一分钟都安排得满满当当，而是根据每日任务负荷动态调节安排密度，为休息、突发事件和自由活动保留空间。</p>
+      <div class="densitybar"><i style="width:62%"></i><span>密度 62%</span></div>
+    </article>
+    <article class="smallmod smallmod--red">
+      <div class="smallmod__top"><span>06</span><i>F.06</i></div>
+      <h3>自主控制</h3>
+      <div class="module__en">USER CONTROL</div>
+      <p>自动规划不意味着失去选择权。用户可以随时手动修改任务时间、调整安排，系统则根据修改结果协调其他日程。</p>
+      <div class="smallmod__drag"><i></i>拖拽调整 · 自动协调</div>
+    </article>
+  </div>
+
+  <figure class="fig02">
+    <figcaption class="figcap"><b>图 02</b> 临时事件插入后的自动重排 / BEFORE &amp; AFTER</figcaption>
+    <div class="fig02__rows">
+      <div class="fig02__row">
+        <span class="fig02__tag">BEFORE</span>
+        <div class="fig02__blocks">
+          <b class="bk bk--fix" style="left:0;width:19%">课程</b>
+          <b class="bk bk--task" style="left:20%;width:16%">报告</b>
+          <b class="bk bk--fix" style="left:37%;width:18%">组会</b>
+          <b class="bk bk--task" style="left:56%;width:15%">阅读</b>
+          <b class="bk bk--free" style="left:72%;width:27%">自由</b>
+        </div>
+      </div>
+      <div class="fig02__arrow">RE—PLAN <span>→</span></div>
+      <div class="fig02__row fig02__row--after">
+        <span class="fig02__tag fig02__tag--red">AFTER</span>
+        <div class="fig02__blocks">
+          <b class="bk bk--fix" style="left:0;width:19%">课程</b>
+          <b class="bk bk--task" style="left:20%;width:16%">报告</b>
+          <b class="bk bk--fix" style="left:37%;width:25%">组会 +45′</b>
+          <b class="bk bk--task" style="left:63%;width:14%">阅读</b>
+          <b class="bk bk--free" style="left:78%;width:21%">自由</b>
+          <i class="fig02__delta" style="left:62.2%">+45′</i>
+        </div>
+      </div>
+    </div>
+    <p class="fig02__note">剩余时间重新评估，后续任务自动后移；被压缩的留白由系统重新分配。</p>
+  </figure>
+
+  <div class="p4__quote">让计划始终与现实保持同步。</div>
+
+  <div class="folio"><span>DAYFLOW — 动态调整 / REAL—TIME</span><span>第 04 版 / 共 08 版</span></div>
+  <div class="crop crop--tl"></div><div class="crop crop--tr"></div>
+  <div class="crop crop--bl"></div><div class="crop crop--br"></div>
+</section>
+
+<!-- ============================================================
+     PAGE 05 — 规划逻辑
+     ============================================================ -->
+<section class="page p5">
+  <div class="grain grain--dark"></div>
+  <div class="runhead runhead--light">
+    <span>DAYFLOW 产品设计书</span>
+    <span class="runhead__mid">АЛГОРИТМ / РАСЧЁТ</span>
+    <span>2026.11 / V1.0</span>
+  </div>
+
+  <div class="ghost24">24</div>
+
+  <div class="p5__kicker kicker kicker--light"><i></i>03 / 规划逻辑 — SCHEDULING ENGINE</div>
+  <div class="p5__head">
+    <h2>系统如何安排一天。</h2>
+    <p>先拆出「固定」与「自由」，再按优先级把任务放进真正合适的位置；最后的密度检查，为休息与意外留出空间。</p>
+  </div>
+  <div class="rule-thick rule-thick--light"></div>
+
+  <div class="daychart">
+    <div class="daychart__head">
+      <span>СУТКИ / 24H — 06:00 → 24:00</span>
+      <span class="daychart__legend"><i class="lg-fix"></i>固定 <i class="lg-task"></i>任务 <i class="lg-free"></i>留白</span>
+    </div>
+    <div class="daychart__axis"><span>06</span><span>08</span><span>10</span><span>12</span><span>14</span><span>16</span><span>18</span><span>20</span><span>22</span><span>24</span></div>
+    <div class="daychart__lane daychart__lane--fixed">
+      <em>FIXED</em>
+      <b class="ev" style="left:11%;width:11%">课程</b>
+      <b class="ev" style="left:39%;width:8%">组会</b>
+      <b class="ev" style="left:61%;width:6%">运动</b>
+    </div>
+    <div class="daychart__lane daychart__lane--free">
+      <em>FREE</em>
+    </div>
+    <div class="daychart__lane daychart__lane--task">
+      <em>TASKS</em>
+      <b class="tk" style="left:22.5%;width:8.5%">报告<small>45′×2</small></b>
+      <b class="tk" style="left:50%;width:6.5%">阅读<small>30′×2</small></b>
+      <b class="tk" style="left:72%;width:9%">算法复习<small>60′</small></b>
+      <b class="tk" style="left:84%;width:3.5%">笔记</b>
+    </div>
+    <div class="daychart__callouts">
+      <div class="callout c1"><span>①</span>识别自由时间</div>
+      <div class="callout c2"><span>②</span>评估任务适配</div>
+      <div class="callout c3"><span>③</span>调节安排密度</div>
+    </div>
+    <div class="daychart__foot">
+      <span>DENSITY / 安排密度</span>
+      <div class="dbar"><i style="width:62%"></i></div>
+      <b>62%</b>
+      <em>留白 38%</em>
+    </div>
+  </div>
+
+  <div class="params">
+    <div class="params__label">PARAMETERS<span>规划参数</span></div>
+    <div class="param"><b>优先级</b><span>P1 / P2 / P3</span><small>决定任务进入时间表的顺序</small></div>
+    <div class="param"><b>单次投入</b><span>25 / 45 / 60′</span><small>决定任务块的切分方式</small></div>
+    <div class="param"><b>安排密度</b><span>55 — 75%</span><small>按每日负荷动态调节</small></div>
+    <div class="param"><b>缓冲时间</b><span>15′</span><small>任务之间保留切换余量</small></div>
+  </div>
+
+  <div class="flow">
+    <div class="flow__step">
+      <em>01</em><span>ВХОД</span><b>输入</b><p>固定日程、待办事项、优先级、耗时与截止日期。</p>
+      <div class="flow__viz">
+        <svg viewBox="0 0 100 64" aria-hidden="true">
+          <rect x="0" y="6" width="66" height="9" fill="none" stroke="rgba(242,239,230,.35)" stroke-width="1.6"/>
+          <rect x="0" y="24" width="86" height="9" fill="none" stroke="rgba(242,239,230,.35)" stroke-width="1.6"/>
+          <rect x="0" y="42" width="54" height="9" fill="none" stroke="rgba(242,239,230,.35)" stroke-width="1.6"/>
+          <rect x="0" y="6" width="9" height="9" fill="#E63225"/>
+          <rect x="0" y="24" width="9" height="9" fill="#E63225"/>
+          <rect x="0" y="42" width="9" height="9" fill="#E63225"/>
+        </svg>
+      </div>
+    </div>
+    <div class="flow__arrow">→</div>
+    <div class="flow__step">
+      <em>02</em><span>РАСЧЁТ</span><b>计算</b><p>识别空闲区间，按优先级与时长匹配任务块。</p>
+      <div class="flow__viz">
+        <svg viewBox="0 0 100 64" aria-hidden="true">
+          <rect x="0" y="10" width="26" height="12" fill="rgba(242,239,230,.16)"/>
+          <rect x="28" y="10" width="22" height="12" fill="#E63225"/>
+          <rect x="52" y="10" width="20" height="12" fill="rgba(242,239,230,.16)"/>
+          <rect x="74" y="10" width="26" height="12" fill="rgba(242,239,230,.16)"/>
+          <path d="M0 44 H86" stroke="rgba(242,239,230,.4)" stroke-width="1.4"/>
+          <path d="M86 38 l10 6 -10 6" fill="none" stroke="#E63225" stroke-width="1.8"/>
+        </svg>
+      </div>
+    </div>
+    <div class="flow__arrow">→</div>
+    <div class="flow__step">
+      <em>03</em><span>ВЫХОД</span><b>输出</b><p>每日时间表，并随实际情况持续重排。</p>
+      <div class="flow__viz">
+        <svg viewBox="0 0 100 64" aria-hidden="true">
+          <g fill="rgba(242,239,230,.18)">
+            <rect x="0" y="4" width="18" height="10"/><rect x="21" y="4" width="26" height="10"/>
+            <rect x="50" y="4" width="12" height="10"/><rect x="65" y="4" width="35" height="10"/>
+            <rect x="50" y="22" width="20" height="10"/><rect x="0" y="40" width="36" height="10"/>
+            <rect x="39" y="40" width="18" height="10"/><rect x="60" y="40" width="40" height="10"/>
+          </g>
+          <rect x="21" y="22" width="26" height="10" fill="#E63225"/>
+          <rect x="73" y="22" width="27" height="10" fill="rgba(242,239,230,.18)"/>
+        </svg>
+      </div>
+    </div>
+  </div>
+
+  <p class="p5__note">规划密度随当日任务负荷变化；临时事件会触发一次局部重算，而不是推翻整张时间表。</p>
+
+  <div class="folio folio--light"><span>DAYFLOW — 规划逻辑 / ENGINE</span><span>第 05 版 / 共 08 版</span></div>
+  <div class="crop crop--tl crop--light"></div><div class="crop crop--tr crop--light"></div>
+  <div class="crop crop--bl crop--light"></div><div class="crop crop--br crop--light"></div>
+</section>
+
+<!-- ============================================================
+     PAGE 06 — 产品理念
+     ============================================================ -->
+<section class="page p6">
+  <div class="grain grain--dark"></div>
+  <div class="runhead runhead--light">
+    <span>DAYFLOW 产品设计书</span>
+    <span class="runhead__mid">МАНИФЕСТ / ФИЛОСОФИЯ</span>
+    <span>2026.11 / V1.0</span>
+  </div>
+
+  <div class="p6__circle"></div>
+  <div class="p6__vertical">ВРЕМЯ · СВОБОДА · РИТМ</div>
+
+  <div class="p6__kicker kicker kicker--light"><i></i>04 / 产品理念 — MANIFESTO</div>
+
+  <h2 class="p6__title">时间管理<br>不应该成为<br><em>另一种负担。</em></h2>
+
+  <div class="p6__cols">
+    <p>我们常常拥有许多想要完成的事情，却很难判断应该从哪里开始，也很难在不断变化的日常生活中维持原有计划。</p>
+    <p>DayFlow 希望解决的，正是从「知道自己要做什么」到「知道自己应该什么时候做」之间的距离。</p>
+    <p>它将繁琐的时间计算与任务分配交给系统，把安排生活的主动权留给用户。</p>
+    <p>我们相信，好的时间规划不是让每一天都被任务填满，而是在有限的时间里找到效率与自由之间的平衡。</p>
+  </div>
+
+  <blockquote class="p6__pull">
+    <span>ПРИНЦИП / 原则</span>
+    <p>把安排生活的<br>主动权留给用户。</p>
+  </blockquote>
+
+  <div class="p6__values">
+    <div><b>01</b><span>效率 / EFFICIENCY</span><p>把繁琐的时间计算交给系统。</p></div>
+    <div><b>02</b><span>自由 / FREEDOM</span><p>为休息与自由活动保留空间。</p></div>
+    <div><b>03</b><span>节奏 / RHYTHM</span><p>让计划始终与现实保持同步。</p></div>
+  </div>
+
+  <div class="p6__slogan">
+    <div class="p6__slogan-main">DAYFLOW</div>
+    <div class="p6__slogan-txt">MAKE TIME WORK FOR YOU.<span>让时间为你工作。</span></div>
+    <div class="p6__slogan-ratio">70 / 20 / 10<span>信息 · 构成 · 实验</span></div>
+  </div>
+
+  <div class="folio folio--light"><span>DAYFLOW — 产品理念 / MANIFESTO</span><span>第 06 版 / 共 08 版</span></div>
+  <div class="crop crop--tl crop--light"></div><div class="crop crop--tr crop--light"></div>
+  <div class="crop crop--bl crop--light"></div><div class="crop crop--br crop--light"></div>
+</section>
+
+<!-- ============================================================
+     PAGE 07 — 视觉系统
+     ============================================================ -->
+<section class="page p7">
+  <div class="grain"></div>
+  <div class="runhead">
+    <span>DAYFLOW 产品设计书</span>
+    <span class="runhead__mid">ВИЗУАЛЬНАЯ СИСТЕМА</span>
+    <span>2026.11 / V1.0</span>
+  </div>
+
+  <div class="p7__kicker kicker"><i></i>05 / 视觉系统 — VISUAL SYSTEM</div>
+  <div class="p7__head">
+    <h2>构成主义<br>× 数字界面</h2>
+    <div class="p7__head-r">
+      <p>经典苏联构成主义与现代数字界面的结合。强烈的红黑白对比、几何切割、粗重字体与非对称布局，构成 DayFlow 的产品辨识度。</p>
+      <span>RETRO—FUTURISM / 旧时代的未来主义</span>
+    </div>
+  </div>
+  <div class="rule-thick"></div>
+
+  <div class="vs-colors">
+    <div class="vs-label">01 / 色彩系统<span>COLOUR</span></div>
+    <div class="chips">
+      <div class="chip" style="background:#E63225;color:#fff"><b>#E63225</b><span>Signal Red</span><i>强调 · 中等面积</i></div>
+      <div class="chip" style="background:#171717;color:#F2EFE6"><b>#171717</b><span>Ink Black</span><i>秩序 · 文字</i></div>
+      <div class="chip chip--line" style="background:#F2EFE6"><b>#F2EFE6</b><span>Paper White</span><i>页面底色</i></div>
+      <div class="chip" style="background:#FFFFFF"><b>#FFFFFF</b><span>Pure White</span><i>反白 · 留白</i></div>
+      <div class="chip" style="background:#A7A49C;color:#171717"><b>#A7A49C</b><span>Industrial Grey</span><i>辅助信息</i></div>
+      <div class="chip" style="background:#254B70;color:#fff"><b>#254B70</b><span>Deep Blue</span><i>少量点缀</i></div>
+      <div class="chip" style="background:#9F211B;color:#fff"><b>#9F211B</b><span>Dark Red</span><i>印刷叠色</i></div>
+    </div>
+    <div class="ratio">
+      <div class="ratio__bar"><i style="width:70%"></i><i style="width:20%"></i><i style="width:10%"></i></div>
+      <div class="ratio__legend"><span><b>70%</b> 现代信息设计</span><span><b>20%</b> 构成主义</span><span><b>10%</b> 实验视觉</span></div>
+    </div>
+  </div>
+
+  <div class="vs-type">
+    <div class="vs-label">02 / 字体<span>TYPOGRAPHY</span></div>
+    <div class="type-spec">
+      <div class="ts ts--1"><span>Aa / Display</span><b>DAYFLOW 24</b><i>Bahnschrift · Condensed 700</i></div>
+      <div class="ts ts--2"><span>Aa / 中文标题</span><b>让时间流动起来</b><i>Noto Sans SC · Black</i></div>
+      <div class="ts ts--3"><span>Aa / 中文正文</span><p>时间管理不应该成为另一种负担。好的时间规划不是让每一天都被任务填满，而是在有限的时间里找到效率与自由之间的平衡。</p><i>Noto Serif SC · Regular 9pt / 1.95</i></div>
+    </div>
+    <div class="type-note">西文候选：Space Grotesk · IBM Plex Sans · Archivo<br>中文回退：Noto Sans SC → Microsoft YaHei</div>
+  </div>
+
+  <div class="vs-geo">
+    <div class="vs-label">03 / 几何语言<span>GEOMETRY</span></div>
+    <div class="geos">
+      <div class="geo"><i class="g-rect"></i><span>大型色块</span></div>
+      <div class="geo"><i class="g-tri"></i><span>锐角三角</span></div>
+      <div class="geo"><i class="g-circle"></i><span>圆与扇形</span></div>
+      <div class="geo"><i class="g-cut"></i><span>斜向切割</span></div>
+      <div class="geo"><i class="g-line"></i><span>粗线条</span></div>
+      <div class="geo"><i class="g-grid"></i><span>非对称网格</span></div>
+      <div class="geo"><i class="g-over"></i><span>几何重叠</span></div>
+      <div class="geo"><i class="g-num">01</i><span>工业编号</span></div>
+    </div>
+  </div>
+
+  <div class="vs-texture">
+    <div class="vs-label">04 / 材质与纹理<span>TEXTURE</span></div>
+    <div class="tex">
+      <div class="tex__item tex--grain"><span>纸张颗粒</span></div>
+      <div class="tex__item tex--dots"><span>印刷网点</span></div>
+      <div class="tex__item tex--offset"><b>套色偏移</b><span>REGISTRATION</span></div>
+      <div class="tex__item tex--marks"><span>印刷辅助线</span></div>
+    </div>
+    <p class="vs-note">纹理仅作用于纸张与色块，不覆盖正文；功能区域保持最高辨识度。</p>
+  </div>
+
+  <div class="p7__band">
+    <div class="p7__band-l">
+      <span>ВИЗУАЛЬНАЯ СИСТЕМА</span>
+      <b>VISUAL SYSTEM</b>
+    </div>
+    <div class="p7__band-m">
+      <span>70%</span> 现代信息设计
+      <span>20%</span> 构成主义
+      <span>10%</span> 实验视觉
+    </div>
+    <div class="p7__band-r">DAYFLOW<span>2026 / V1.0</span></div>
+  </div>
+
+  <div class="folio"><span>DAYFLOW — 视觉系统 / VISUAL SYSTEM</span><span>第 07 版 / 共 08 版</span></div>
+  <div class="crop crop--tl"></div><div class="crop crop--tr"></div>
+  <div class="crop crop--bl"></div><div class="crop crop--br"></div>
+</section>
+
+<!-- ============================================================
+     PAGE 08 — 界面应用
+     ============================================================ -->
+<section class="page p8">
+  <div class="grain"></div>
+  <div class="runhead">
+    <span>DAYFLOW 产品设计书</span>
+    <span class="runhead__mid">ИНТЕРФЕЙС / ПРИМЕНЕНИЕ</span>
+    <span>2026.11 / V1.0</span>
+  </div>
+
+  <div class="p8__kicker kicker"><i></i>06 / 界面应用 — INTERFACE</div>
+
+  <figure class="screen">
+    <div class="screen__head">
+      <span>DAYFLOW — 首页 / HERO</span>
+      <span>1600 × 1000 · DESKTOP</span>
+    </div>
+    <div class="screen__view">
+      <img src="../assets/shot-hero.png" alt="DayFlow 首页视觉">
+      <span class="screen__mark m1">01</span>
+      <span class="screen__mark m2">02</span>
+      <span class="screen__mark m3">03</span>
+    </div>
+    <div class="screen__notes">
+      <span><b>01</b> 构成主义标题与红色色块</span>
+      <span><b>02</b> 自动生成的日程板</span>
+      <span><b>03</b> 工业编号与辅助线</span>
+    </div>
+    <figcaption class="figcap"><b>图 03</b> 首页首屏：海报式构图与真实产品信息并置</figcaption>
+  </figure>
+
+  <div class="p8__cols">
+    <div class="p8__col">
+      <div class="vs-label">页面结构<span>STRUCTURE</span></div>
+      <ol class="p8__list">
+        <li><b>01</b>顶部状态条 / 系统信息</li>
+        <li><b>02</b>主导航 / 模块入口</li>
+        <li><b>03</b>首屏 / 主张与日程板</li>
+        <li><b>04</b>产品简介 / 报纸栏</li>
+        <li><b>05</b>核心功能 / 六宫格</li>
+        <li><b>06</b>规划逻辑 / 时间轴</li>
+        <li><b>07</b>产品理念 / 宣言页</li>
+        <li><b>08</b>页脚 / 索引与档案</li>
+      </ol>
+    </div>
+    <div class="p8__col">
+      <div class="vs-label">组件与交互<span>COMPONENTS</span></div>
+      <ul class="p8__rules">
+        <li>所有按钮与卡片保持直角，不使用大圆角。</li>
+        <li>编号贯穿全站：模块 F.01—F.06，章节 01—05。</li>
+        <li>时间块使用颜色编码：黑＝固定，红＝任务，斜线＝留白。</li>
+        <li>悬停状态仅改变填充与位移，不改变布局。</li>
+        <li>动效克制：滚动显现、任务重排、跑马灯。</li>
+      </ul>
+      <div class="p8__stamp">PRINTED<br>FOR THE<br>WEB</div>
+    </div>
+  </div>
+
+  <blockquote class="p8__quote">
+    <span>“</span>
+    <p>好的时间规划不是让每一天都被任务填满，而是在有限的时间里找到效率与自由之间的平衡。</p>
+  </blockquote>
+
+  <div class="colophon">
+    <div class="colophon__brand">DAYFLOW<sup>®</sup><span>MAKE TIME WORK FOR YOU.</span></div>
+    <div class="colophon__grid">
+      <div><span>版本</span><b>V1.0 / 2026.11</b></div>
+      <div><span>开本</span><b>210 × 297 mm</b></div>
+      <div><span>字体</span><b>Bahnschrift / Noto Sans SC / Noto Serif SC</b></div>
+      <div><span>色彩</span><b>#E63225 · #171717 · #F2EFE6</b></div>
+    </div>
+    <div class="colophon__end">END<span>第 08 版 / 共 08 版</span></div>
+  </div>
+
+  <div class="crop crop--tl"></div><div class="crop crop--tr"></div>
+  <div class="crop crop--bl"></div><div class="crop crop--br"></div>
+</section>
+
+</body>
+</html>

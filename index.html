@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DayFlow — Make Time Work for You.</title>
+<meta name="description" content="DayFlow 是一款以智能日程规划为核心的个人时间管理工具。让时间流动起来，让生活井然有序。">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ============ 顶部工业状态条 ============ -->
+<div class="ticker" aria-hidden="true">
+  <div class="ticker__track">
+    <span>SYSTEM ONLINE</span><i></i>
+    <span>智能日程规划 / AUTO SCHEDULING</span><i></i>
+    <span>MAKE TIME WORK FOR YOU.</span><i></i>
+    <span>让时间流动起来，让生活井然有序</span><i></i>
+    <span>№ 01 — DAYFLOW</span><i></i>
+    <span>SYSTEM ONLINE</span><i></i>
+    <span>智能日程规划 / AUTO SCHEDULING</span><i></i>
+    <span>MAKE TIME WORK FOR YOU.</span><i></i>
+    <span>让时间流动起来，让生活井然有序</span><i></i>
+    <span>№ 01 — DAYFLOW</span><i></i>
+  </div>
+</div>
+
+<!-- ============ 导航 ============ -->
+<header class="nav">
+  <a class="logo" href="#top" aria-label="DayFlow 首页">
+    <span class="logo__mark">D</span>
+    <span class="logo__type">DAYFLOW<sup>®</sup></span>
+  </a>
+  <nav class="nav__links" aria-label="主导航">
+    <a href="#about"><b>01</b> 概览</a>
+    <a href="#features"><b>02</b> 核心功能</a>
+    <a href="#logic"><b>03</b> 规划逻辑</a>
+    <a href="#manifesto"><b>04</b> 理念</a>
+  </nav>
+  <div class="nav__right">
+    <span class="nav__status"><i></i>PLANNER READY</span>
+    <a class="btn btn--solid" href="#logic">开始规划<span>→</span></a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero">
+    <div class="hero__grid" aria-hidden="true"></div>
+    <div class="hero__disc" aria-hidden="true"></div>
+    <div class="hero__ring" aria-hidden="true"></div>
+    <div class="hero__bar" aria-hidden="true"></div>
+    <span class="reg reg--tl" aria-hidden="true"></span>
+    <span class="reg reg--tr" aria-hidden="true"></span>
+
+    <div class="hero__inner">
+      <div class="hero__copy">
+        <p class="kicker"><span class="kicker__sq"></span>№ 01 — 个人时间规划系统 / PERSONAL TIME SYSTEM</p>
+        <h1 class="hero__title">让时间<br><span class="mark">流动</span>起来</h1>
+        <p class="hero__latin">MAKE TIME WORK FOR YOU.</p>
+        <p class="hero__lede">DayFlow 将时间规划的过程交给系统。输入固定日程、待办事项与优先级，自动生成每日计划，把分散的空闲时间转化为合理的任务安排。</p>
+        <div class="hero__actions">
+          <a class="btn btn--solid" href="#logic">开始规划<span>→</span></a>
+          <a class="btn btn--ghost" href="DayFlow-产品设计书.pdf">阅读设计书<span>↗</span></a>
+        </div>
+        <dl class="hero__stats">
+          <div><dt>24<small>H</small></dt><dd>每日可支配时间识别</dd></div>
+          <div><dt>06</dt><dd>核心功能模块</dd></div>
+          <div><dt>AUTO</dt><dd>动态重排与协调</dd></div>
+        </dl>
+      </div>
+
+      <!-- 日程板 -->
+      <div class="board-wrap">
+        <div class="board">
+          <div class="board__head">
+            <span class="board__today">СЕГОДНЯ <b>/ 今日</b></span>
+            <span class="board__date">11.30 / SUN</span>
+          </div>
+          <div class="board__body">
+            <div class="board__hours" aria-hidden="true">
+              <span>06</span><span>08</span><span>10</span><span>12</span><span>14</span><span>16</span><span>18</span><span>20</span><span>22</span>
+            </div>
+            <div class="board__grid" aria-hidden="true"></div>
+            <div class="board__col">
+              <article class="slot slot--fixed" style="--y:10%;--h:11%">
+                <span class="slot__time">08:00</span>
+                <span class="slot__name">课程 · 数据结构</span>
+                <span class="slot__tag">FIXED</span>
+              </article>
+              <article class="slot slot--task" style="--y:23%;--h:14%">
+                <span class="slot__time">10:00</span>
+                <span class="slot__name">报告初稿 / P1</span>
+                <span class="slot__tag">45′×2</span>
+              </article>
+              <article class="slot slot--fixed" style="--y:40%;--h:9%">
+                <span class="slot__time">13:00</span>
+                <span class="slot__name">组会 · 项目同步</span>
+                <span class="slot__tag">FIXED</span>
+              </article>
+              <article class="slot slot--rest" style="--y:51%;--h:7%">
+                <span class="slot__time">14:30</span>
+                <span class="slot__name">留白 · 休息</span>
+              </article>
+              <article class="slot slot--task" style="--y:60%;--h:12%">
+                <span class="slot__time">15:30</span>
+                <span class="slot__name">阅读 / 文献综述</span>
+                <span class="slot__tag">P2</span>
+              </article>
+              <article class="slot slot--task slot--outline" style="--y:74%;--h:10%">
+                <span class="slot__time">18:00</span>
+                <span class="slot__name">复习 · 算法</span>
+                <span class="slot__tag">P3</span>
+              </article>
+              <article class="slot slot--rest" style="--y:86%;--h:6%">
+                <span class="slot__time">21:00</span>
+                <span class="slot__name">自由时间</span>
+              </article>
+            </div>
+          </div>
+          <div class="board__foot">
+            <span>AUTO—GENERATED</span><span>DENSITY 62%</span>
+          </div>
+        </div>
+        <div class="stamp" aria-hidden="true">规划<br>完成<span>OK</span></div>
+        <div class="board__annotation" aria-hidden="true">
+          <span>↑ 固定日程</span>
+          <span>■ 自动分配任务</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero__edge" aria-hidden="true">
+      <span>ВРЕМЯ РАБОТАЕТ НА ВАС</span>
+    </div>
+
+    <div class="hero__foot">
+      <span class="hero__foot-label">SCROLL TO EXPLORE</span>
+      <span class="hero__foot-arrow">↓</span>
+      <span class="hero__foot-ticks" aria-hidden="true"></span>
+      <span class="hero__foot-meta">SYSTEM 01 — 06 / MAKE TIME WORK FOR YOU</span>
+    </div>
+  </section>
+
+  <!-- ============ 跑马灯 ============ -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee__track">
+      <span>MAKE TIME WORK FOR YOU</span><i>◆</i>
+      <span>让时间为你工作</span><i>◆</i>
+      <span>AUTO SCHEDULING</span><i>◆</i>
+      <span>动态调整</span><i>◆</i>
+      <span>MAKE TIME WORK FOR YOU</span><i>◆</i>
+      <span>让时间为你工作</span><i>◆</i>
+      <span>AUTO SCHEDULING</span><i>◆</i>
+      <span>动态调整</span><i>◆</i>
+    </div>
+  </div>
+
+  <!-- ============ 01 概览 ============ -->
+  <section class="section intro" id="about">
+    <div class="section-head">
+      <span class="section-head__num">01</span>
+      <h2 class="section-head__title">产品简介</h2>
+      <span class="section-head__en">OVERVIEW / DAYFLOW</span>
+      <span class="section-head__rule"></span>
+    </div>
+
+    <div class="intro__grid">
+      <div class="intro__statement">
+        <p>不是日历。<br>不是待办清单。<br><em>是时间分配。</em></p>
+        <div class="intro__tick" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      </div>
+
+      <div class="intro__body">
+        <p class="dropcap">DayFlow 是一款以智能日程规划为核心的个人时间管理工具，旨在帮助用户更合理地分配时间，在学习、工作与生活之间建立有序而灵活的节奏。</p>
+        <p>不同于传统日历和待办事项工具需要用户手动安排每一项任务，DayFlow 希望将时间规划的过程交给系统。</p>
+        <p>用户只需输入自己的固定日程、待办事项、任务优先级、预计耗时与截止日期，DayFlow 就能综合考虑时间约束、任务紧急程度和个人安排，自动生成每日计划，将分散的空闲时间转化为合理的任务安排。</p>
+      </div>
+
+      <aside class="intro__aside">
+        <span class="intro__aside-label">核心命题 / THE GAP</span>
+        <p>从「知道自己要做什么」<br>到「知道自己应该什么时候做」。</p>
+        <div class="intro__aside-foot"><span>PLAN</span><span>→</span><span>DO</span></div>
+      </aside>
+    </div>
+
+    <div class="figure figure--intro" aria-hidden="true">
+      <div class="figure__label">FIG. 01 — 固定日程与可自由支配时间</div>
+      <div class="figure__track">
+        <span class="blk blk--fixed" style="--w:14%">FIXED</span>
+        <span class="blk blk--free" style="--w:26%">FREE</span>
+        <span class="blk blk--fixed" style="--w:11%">FIXED</span>
+        <span class="blk blk--free" style="--w:18%">FREE</span>
+        <span class="blk blk--fixed" style="--w:9%">FIXED</span>
+        <span class="blk blk--free" style="--w:22%">FREE</span>
+      </div>
+      <div class="figure__axis"><span>06:00</span><span>12:00</span><span>18:00</span><span>24:00</span></div>
+    </div>
+  </section>
+
+  <!-- ============ 02 核心功能 ============ -->
+  <section class="section features" id="features">
+    <div class="section-head">
+      <span class="section-head__num">02</span>
+      <h2 class="section-head__title">核心功能</h2>
+      <span class="section-head__en">SIX MODULES / SYSTEM</span>
+      <span class="section-head__rule"></span>
+    </div>
+    <p class="features__lede">六个模块，构成一套完整的时间分配系统：从固定日程中识别自由时间，再把任务放进真正合适的位置。</p>
+
+    <div class="features__grid">
+
+      <article class="card card--wide">
+        <div class="card__top">
+          <span class="card__num">F.01</span>
+          <svg class="icon" viewBox="0 0 64 64" aria-hidden="true">
+            <rect x="6" y="10" width="52" height="48" fill="none" stroke="currentColor" stroke-width="4"/>
+            <line x1="6" y1="24" x2="58" y2="24" stroke="currentColor" stroke-width="4"/>
+            <line x1="20" y1="4" x2="20" y2="16" stroke="currentColor" stroke-width="4"/>
+            <line x1="44" y1="4" x2="44" y2="16" stroke="currentColor" stroke-width="4"/>
+            <rect x="34" y="32" width="16" height="12" fill="#E63225"/>
+            <line x1="13" y1="34" x2="23" y2="34" stroke="currentColor" stroke-width="4"/>
+            <line x1="13" y1="44" x2="27" y2="44" stroke="currentColor" stroke-width="4"/>
+          </svg>
+        </div>
+        <h3 class="card__title">固定日程管理</h3>
+        <p class="card__en">FIXED SCHEDULE</p>
+        <p class="card__text">记录课程、会议及其他周期性活动，支持重复规则与临时调整。系统以此为基础识别用户每天真正可以自由支配的时间。</p>
+        <span class="card__corner" aria-hidden="true"></span>
+      </article>
+
+      <article class="card">
+        <div class="card__top">
+          <span class="card__num">F.02</span>
+          <svg class="icon" viewBox="0 0 64 64" aria-hidden="true">
+            <rect x="8" y="8" width="34" height="10" fill="none" stroke="currentColor" stroke-width="4"/>
+            <rect x="8" y="24" width="48" height="10" fill="none" stroke="currentColor" stroke-width="4"/>
+            <rect x="8" y="40" width="42" height="10" fill="none" stroke="currentColor" stroke-width="4"/>
+            <path d="M22 13 L26 17 L33 9" fill="none" stroke="#E63225" stroke-width="4"/>
+            <path d="M46 29 L50 33 L57 25" fill="none" stroke="#E63225" stroke-width="4"/>
+          </svg>
+        </div>
+        <h3 class="card__title">灵活任务管理</h3>
+        <p class="card__en">FLEXIBLE TASKS</p>
+        <p class="card__text">集中管理待办事项，设置任务优先级、截止日期、预计耗时及单次投入时间。支持任务拆分，让长期目标也能自然融入日常安排。</p>
+      </article>
+
+      <article class="card card--dark">
+        <div class="card__top">
+          <span class="card__num">F.03</span>
+          <svg class="icon" viewBox="0 0 64 64" aria-hidden="true">
+            <line x1="6" y1="20" x2="58" y2="20" stroke="currentColor" stroke-width="3"/>
+            <line x1="6" y1="32" x2="58" y2="32" stroke="currentColor" stroke-width="3"/>
+            <line x1="6" y1="44" x2="58" y2="44" stroke="currentColor" stroke-width="3"/>
+            <rect x="10" y="14" width="22" height="12" fill="currentColor"/>
+            <rect x="26" y="26" width="14" height="12" fill="#E63225"/>
+            <path d="M18 52 L46 52" stroke="currentColor" stroke-width="4"/>
+            <path d="M40 46 L48 52 L40 58" fill="none" stroke="currentColor" stroke-width="4"/>
+          </svg>
+        </div>
+        <h3 class="card__title">智能日程规划</h3>
+        <p class="card__en">AUTO PLAN</p>
+        <p class="card__text">根据固定日程与待办任务，自动分配每日可用时间。综合考虑任务优先级、时间适配程度和个人安排，生成合理的时间表。</p>
+        <span class="card__corner" aria-hidden="true"></span>
+      </article>
+
+      <article class="card card--wide">
+        <div class="card__top">
+          <span class="card__num">F.04</span>
+          <svg class="icon" viewBox="0 0 64 64" aria-hidden="true">
+            <path d="M50 22 A 22 22 0 0 0 14 30" fill="none" stroke="currentColor" stroke-width="4"/>
+            <path d="M14 16 L14 30 L28 30" fill="none" stroke="currentColor" stroke-width="4"/>
+            <path d="M14 42 A 22 22 0 0 0 50 34" fill="none" stroke="#E63225" stroke-width="4"/>
+            <path d="M50 48 L50 34 L36 34" fill="none" stroke="#E63225" stroke-width="4"/>
+          </svg>
+        </div>
+        <h3 class="card__title">动态调整</h3>
+        <p class="card__en">DYNAMIC RESCHEDULE</p>
+        <p class="card__text">当临时事件打乱原有计划，或任务实际耗时与预期不符时，系统能够重新评估剩余时间，调整后续任务安排，让计划始终与现实保持同步。</p>
+      </article>
+
+      <article class="card card--red">
+        <div class="card__top">
+          <span class="card__num">F.05</span>
+          <svg class="icon" viewBox="0 0 64 64" aria-hidden="true">
+            <rect x="8" y="34" width="10" height="20" fill="currentColor"/>
+            <rect x="23" y="22" width="10" height="32" fill="none" stroke="currentColor" stroke-width="3"/>
+            <rect x="38" y="38" width="10" height="16" fill="currentColor"/>
+            <rect x="53" y="18" width="6" height="36" fill="none" stroke="currentColor" stroke-width="3" stroke-dasharray="6 4"/>
+          </svg>
+        </div>
+        <h3 class="card__title">灵活的时间管理</h3>
+        <p class="card__en">FLEXIBLE DENSITY</p>
+        <p class="card__text">DayFlow 不追求将每一分钟都安排得满满当当，而是根据每日任务负荷动态调节安排密度，为休息、突发事件和自由活动保留空间。</p>
+      </article>
+
+      <article class="card">
+        <div class="card__top">
+          <span class="card__num">F.06</span>
+          <svg class="icon" viewBox="0 0 64 64" aria-hidden="true">
+            <rect x="10" y="12" width="36" height="36" fill="none" stroke="currentColor" stroke-width="4"/>
+            <rect x="30" y="30" width="24" height="24" fill="#F2EFE6" stroke="#E63225" stroke-width="4"/>
+            <line x1="10" y1="12" x2="30" y2="30" stroke="#E63225" stroke-width="3" stroke-dasharray="5 4"/>
+            <rect x="42" y="42" width="6" height="6" fill="#E63225"/>
+          </svg>
+        </div>
+        <h3 class="card__title">自主控制</h3>
+        <p class="card__en">USER CONTROL</p>
+        <p class="card__text">自动规划不意味着失去选择权。用户可以随时手动修改任务时间、调整安排，系统则根据修改结果协调其他日程。</p>
+      </article>
+
+      <article class="card card--spec">
+        <span class="spec__label">MODULE INDEX</span>
+        <ol class="spec__list">
+          <li><b>F.01</b> 固定日程管理</li>
+          <li><b>F.02</b> 灵活任务管理</li>
+          <li><b>F.03</b> 智能日程规划</li>
+          <li><b>F.04</b> 动态调整</li>
+          <li><b>F.05</b> 灵活的时间管理</li>
+          <li><b>F.06</b> 自主控制</li>
+        </ol>
+        <span class="spec__stamp">6 / 6<br>ACTIVE</span>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ============ 03 规划逻辑 ============ -->
+  <section class="section logic" id="logic">
+    <div class="section-head section-head--invert">
+      <span class="section-head__num">03</span>
+      <h2 class="section-head__title">规划逻辑</h2>
+      <span class="section-head__en">SCHEDULING ENGINE</span>
+      <span class="section-head__rule"></span>
+    </div>
+
+    <div class="logic__grid">
+      <div class="logic__copy">
+        <p class="logic__lead">系统先把一天拆成「固定」与「自由」，再把任务放进真正合适的位置。</p>
+        <ol class="steps">
+          <li><span class="steps__n">01</span><div><b>识别自由时间</b><p>读取固定日程与重复规则，计算当天真正可自由支配的时间段。</p></div></li>
+          <li><span class="steps__n">02</span><div><b>评估任务</b><p>依据优先级、截止日期、预计耗时与单次投入时间，判断任务的紧急程度与适配时长。</p></div></li>
+          <li><span class="steps__n">03</span><div><b>分配与重排</b><p>把任务块嵌入空闲时段，按负荷调节密度，为休息与突发情况保留空间。</p></div></li>
+        </ol>
+        <button class="btn btn--solid btn--replan" type="button" id="replan">重新规划<span>↻</span></button>
+      </div>
+
+      <div class="logic__figure">
+        <div class="day">
+          <div class="day__head">
+            <span>СУТКИ / 24H</span>
+            <span class="day__clock" id="clock">--:--</span>
+          </div>
+          <div class="day__hours" aria-hidden="true">
+            <span>06</span><span>07</span><span>08</span><span>09</span><span>10</span><span>11</span><span>12</span><span>13</span><span>14</span><span>15</span><span>16</span><span>17</span><span>18</span><span>19</span><span>20</span><span>21</span><span>22</span><span>23</span>
+          </div>
+          <div class="day__lanes">
+            <div class="lane lane--fixed"><span class="lane__label">FIXED</span>
+              <i class="ev ev--fixed" style="--s:2;--l:2">课程</i>
+              <i class="ev ev--fixed" style="--s:7;--l:1.5">组会</i>
+              <i class="ev ev--fixed" style="--s:11;--l:1">运动</i>
+            </div>
+            <div class="lane lane--free"><span class="lane__label">FREE</span></div>
+            <div class="lane lane--tasks" id="taskLane">
+              <span class="lane__label">TASKS</span>
+              <div class="task" data-w="18" style="--s:4;--l:1.5"><b>报告初稿</b><span>45′×2</span></div>
+              <div class="task" data-w="12" style="--s:9;--l:1"><b>文献阅读</b><span>30′×2</span></div>
+              <div class="task" data-w="18" style="--s:13;--l:1.5"><b>算法复习</b><span>60′</span></div>
+              <div class="task" data-w="6" style="--s:15.5;--l:0.5"><b>整理笔记</b><span>20′</span></div>
+            </div>
+          </div>
+          <div class="day__foot">
+            <span><i class="key key--fixed"></i>固定日程</span>
+            <span><i class="key key--task"></i>自动分配任务</span>
+            <span><i class="key key--free"></i>留白</span>
+            <span class="day__density">密度 <b id="density">62</b>%</span>
+          </div>
+        </div>
+        <p class="caption">FIG. 02 — 由固定日程反推自由时间，再按优先级嵌入任务块。点击「重新规划」查看动态重排。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 04 动态调整 ============ -->
+  <section class="section dynamic">
+    <div class="section-head">
+      <span class="section-head__num">04</span>
+      <h2 class="section-head__title">动态调整</h2>
+      <span class="section-head__en">PLAN VS. REALITY</span>
+      <span class="section-head__rule"></span>
+    </div>
+
+    <div class="dynamic__split">
+      <div class="dynamic__panel">
+        <div class="panel__tag">BEFORE<span>13:00</span></div>
+        <div class="mini">
+          <div class="mini__row"><span>09:00</span><b class="m-fixed">课程</b></div>
+          <div class="mini__row"><span>11:00</span><b class="m-task">报告</b></div>
+          <div class="mini__row"><span>13:00</span><b class="m-fixed">组会</b></div>
+          <div class="mini__row"><span>15:00</span><b class="m-task">阅读</b></div>
+          <div class="mini__row"><span>17:00</span><b class="m-task">复习</b></div>
+        </div>
+        <p class="panel__note">临时会议插入，原计划被压缩。</p>
+      </div>
+
+      <div class="dynamic__arrow" aria-hidden="true">
+        <span>RE—PLAN</span>
+        <svg viewBox="0 0 120 40"><path d="M4 20 H104" stroke="currentColor" stroke-width="4"/><path d="M96 8 L112 20 L96 32" fill="none" stroke="currentColor" stroke-width="4"/></svg>
+      </div>
+
+      <div class="dynamic__panel dynamic__panel--after">
+        <div class="panel__tag">AFTER<span>+45′</span></div>
+        <div class="mini">
+          <div class="mini__row"><span>09:00</span><b class="m-fixed">课程</b></div>
+          <div class="mini__row"><span>11:00</span><b class="m-task">报告</b></div>
+          <div class="mini__row"><span>13:00</span><b class="m-fixed">组会 +45′</b></div>
+          <div class="mini__row"><span>15:30</span><b class="m-task">阅读</b></div>
+          <div class="mini__row"><span>17:30</span><b class="m-task">复习</b></div>
+        </div>
+        <p class="panel__note">剩余时间重新评估，后续任务自动后移。</p>
+      </div>
+    </div>
+
+    <p class="dynamic__quote">让计划始终与现实保持同步。</p>
+  </section>
+
+  <!-- ============ 05 理念 ============ -->
+  <section class="manifesto" id="manifesto">
+    <div class="manifesto__vertical" aria-hidden="true">ВРЕМЯ · СВОБОДА · РИТМ</div>
+    <div class="manifesto__inner">
+      <div class="section-head section-head--invert section-head--paper">
+        <span class="section-head__num">05</span>
+        <h2 class="section-head__title">产品理念</h2>
+        <span class="section-head__en">MANIFESTO</span>
+        <span class="section-head__rule"></span>
+      </div>
+
+      <h2 class="manifesto__title">时间管理<br>不应该成为<br><span>另一种负担。</span></h2>
+
+      <div class="manifesto__cols">
+        <p>我们常常拥有许多想要完成的事情，却很难判断应该从哪里开始，也很难在不断变化的日常生活中维持原有计划。</p>
+        <p>DayFlow 希望解决的，正是从「知道自己要做什么」到「知道自己应该什么时候做」之间的距离。</p>
+        <p>它将繁琐的时间计算与任务分配交给系统，把安排生活的主动权留给用户。</p>
+        <p>我们相信，好的时间规划不是让每一天都被任务填满，而是在有限的时间里找到效率与自由之间的平衡。</p>
+      </div>
+
+      <div class="manifesto__foot">
+        <span class="manifesto__mark">DAYFLOW</span>
+        <span class="manifesto__slogan">MAKE TIME WORK FOR YOU.</span>
+        <span class="manifesto__ratio">70 / 20 / 10<span>清晰 · 构成 · 实验</span></span>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="footer__top">
+    <div class="footer__brand">
+      <span class="logo__mark">D</span>
+      <span>DAYFLOW<sup>®</sup></span>
+    </div>
+    <nav class="footer__links" aria-label="页脚导航">
+      <a href="#about">产品简介</a>
+      <a href="#features">核心功能</a>
+      <a href="#logic">规划逻辑</a>
+      <a href="DayFlow-产品设计书.pdf">设计书 PDF</a>
+    </nav>
+    <div class="footer__meta">
+      <span>V1.0 / 2026</span>
+      <span>ПЛАН · РАБОТА · СВОБОДА</span>
+    </div>
+  </div>
+  <div class="footer__wordmark" aria-hidden="true">DAYFLOW</div>
+  <div class="footer__bottom">
+    <span>© 2026 DAYFLOW. 让时间流动起来，让生活井然有序。</span>
+    <span>MADE FOR THE RHYTHM OF REAL LIFE.</span>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
